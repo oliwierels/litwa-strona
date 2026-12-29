@@ -14,7 +14,7 @@
 - Vietoje reikia: maždaug 2×2 m laisvos vietos ir 230 V lizdo
 - Atsakymas į užklausą dažniausiai per 30 minučių; kainą iš karto pasakome telefonu
 - Kontaktai: +48 531 408 004, kontakt@33bots.lt
-- Kalbų versijos: lietuvių (https://33bots.lt), lenkų (https://33bots.pl), vokiečių (https://33bots.de), austriška (https://33bots.at)
+- Kalbų versijos: lietuvių (https://33bots.lt), lenkų (https://33bots.pl), austriška (https://33bots.at)
 
 - [Humanoidinių robotų nuoma renginiams Lietuvoje](https://33bots.lt/)
 

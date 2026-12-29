@@ -8,7 +8,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/" />
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://33bots.at/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/" />
     <image:image>
@@ -160,7 +159,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/humanoidinio-roboto-nuoma.html" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/wypozyczenie-robota.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/humanoiden-roboter-mieten.html" />
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://33bots.at/humanoider-roboter-mieten.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/wypozyczenie-robota.html" />
     <image:image>
@@ -445,7 +443,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/robotas-konferencijai.html" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/oferta-konferencje.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/angebot-konferenzen-galas.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/oferta-konferencje.html" />
     <image:image>
       <image:loc>https://33bots.lt/og/robotas-konferencijai.jpg</image:loc>
@@ -467,7 +464,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/robotas-parodoms.html" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/oferta-targi.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/angebot-messen.html" />
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://33bots.at/messe-roboter-mieten.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/oferta-targi.html" />
     <image:image>
@@ -510,8 +506,7 @@
     <loc>https://33bots.lt/robotas-vedejas.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/robotas-vedejas.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/roboter-eventmoderation.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.de/roboter-eventmoderation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.lt/robotas-vedejas.html" />
     <image:image>
       <image:loc>https://33bots.lt/realizacja-eco-studio-scena.jpg</image:loc>
       <image:title>Humanoidinis robotas Eco Studio finalo scenoje raudonoje šviesoje</image:title>
@@ -522,7 +517,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/robotas-vestuvems.html" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/robot-na-wesele.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/roboter-hochzeit.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/robot-na-wesele.html" />
     <image:image>
       <image:loc>https://33bots.lt/og/robotas-vestuvems.jpg</image:loc>
@@ -754,9 +748,8 @@
     <loc>https://33bots.lt/unitree-g1-nuoma.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/unitree-g1-nuoma.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/unitree-g1-mieten.html" />
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://33bots.at/unitree-g1-mieten.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.de/unitree-g1-mieten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.at/unitree-g1-mieten.html" />
     <image:image>
       <image:loc>https://33bots.lt/og/unitree-g1-nuoma.jpg</image:loc>
       <image:title>Humanoidinis robotas Unitree G1 — nuoma renginiams Lietuvoje</image:title>
@@ -817,7 +810,6 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="lt" href="https://33bots.lt/video-realizacijos.html" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://33bots.pl/realizacje-wideo.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://33bots.de/referenzen-videos.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://33bots.pl/realizacje-wideo.html" />
     <image:image>
       <image:loc>https://33bots.lt/og/video-realizacijos.jpg</image:loc>
