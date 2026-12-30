@@ -14,14 +14,6 @@
       <image:loc>https://33bots.lt/og/index.jpg</image:loc>
       <image:title>Humanoidinis robotas Unitree G1 — nuoma renginiams visoje Lietuvoje</image:title>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://33bots.lt/video/33bots-robot-event-poster.jpg</video:thumbnail_loc>
-      <video:title>Humanoidinis robotas Unitree G1 renginyje — nuoma Lietuvoje | 33bots</video:title>
-      <video:description>Humanoidinis robotas Unitree G1 gyvai: vaikšto, gestikuliuoja, pasitinka svečius ir šoka. Ženklinimas su prekės ženklo logotipu ir QR kodu įskaičiuotas į kainą. Nuoma renginiams, parodoms ir konferencijoms visoje Lietuvoje.</video:description>
-      <video:content_loc>https://33bots.lt/video/33bots-robot-event.mp4</video:content_loc>
-      <video:duration>35</video:duration>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
   </url>
   <url>
     <loc>https://33bots.lt/apie-mus.html</loc>
